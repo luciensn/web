@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="x-dns-prefetch-control" content="off">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OocH8hWNyQO27/Gb/QRhvB/xlrEl4CNoAwNJJMMj/Wo='; style-src 'sha256-1slOMONw2K30gCaCVkT8AclMxMHKB7FhM13pN2Cgj/E='; img-src data:; font-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="theme-color" content="#102a2c">
+    <title id="title">google search</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2220%22 fill=%22%23142e31%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2218%22 fill=%22none%22 stroke=%22%2390e7cf%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%2243%22 cy=%2221%22 r=%226%22 fill=%22%23e0c37e%22/%3E%3Cpath d=%22M12 39Q32 23 52 39%22 fill=%22none%22 stroke=%22%2390e7cf%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+    <style>
+    :root {
+        color-scheme: dark;
+        --ink: #eff9f2;
+        --muted: #a1bcb5;
+        --water: #90e7cf;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #102a2c;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 32px 24px;
+        padding: max(32px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+        color: var(--ink);
+        background:
+            radial-gradient(ellipse at 87% 5%, #356b62 0%, transparent 47%),
+            radial-gradient(ellipse at 7% 85%, #276c6a 0%, transparent 54%),
+            radial-gradient(ellipse at 90% 100%, #244c47 0%, transparent 49%),
+            linear-gradient(155deg, #1a3938, #10282e 55%, #132e29);
+        position: relative;
+        isolation: isolate;
+    }
+    /* Static field lines: no image, animation, or extra download. */
+    body::before {
+        content: "";
+        position: fixed;
+        z-index: -1;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-radial-gradient(ellipse at 87% 5%, transparent 0 48px, rgba(228,244,205,.065) 49px 50px, transparent 51px 74px);
+        -webkit-mask-image: linear-gradient(135deg, transparent 8%, #000 55%, transparent 100%);
+        mask-image: linear-gradient(135deg, transparent 8%, #000 55%, transparent 100%);
+    }
+    .center { width: min(100%, 700px); margin: 0 auto; }
+    .search-card {
+        padding: clamp(24px, 5vw, 44px);
+        border-radius: 42px;
+        border: 1px solid rgba(206,244,223,.23);
+        background: linear-gradient(155deg, rgba(65,103,94,.58), rgba(17,43,45,.89) 64%, rgba(28,59,48,.87));
+        box-shadow: 0 22px 65px rgba(3,19,21,.32), inset 0 1px 0 rgba(241,255,231,.14);
+    }
+    .heading {
+        margin: 0 0 20px;
+        font-size: 11px;
+        line-height: 1.5;
+        font-weight: 600;
+        letter-spacing: .21em;
+        text-align: center;
+        color: var(--muted);
+    }
+    .input-wrap { position: relative; }
+    textarea {
+        display: block;
+        width: 100%;
+        min-height: 248px;
+        margin: 0;
+        padding: 21px 22px;
+        border: 1px solid #82b7ac;
+        border-radius: 28px;
+        -webkit-appearance: none;
+        appearance: none;
+        background: linear-gradient(155deg, #102e31, #142e31 55%, #1b3b36);
+        box-shadow: inset 0 2px 12px rgba(2,15,18,.3), 0 3px 16px rgba(4,28,26,.2);
+        color: var(--ink);
+        caret-color: var(--water);
+        font: 400 18px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        outline: none;
+        resize: vertical;
+        overflow-wrap: anywhere;
+    }
+    textarea:focus {
+        border-color: #b1f4dc;
+        box-shadow: inset 0 2px 12px rgba(2,15,18,.3), 0 0 0 3px rgba(144,231,207,.12), 0 0 26px rgba(144,231,207,.09);
+    }
+    .btn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+    button {
+        width: 100%;
+        min-height: 52px;
+        border: 1px solid rgba(182,224,209,.26);
+        border-radius: 999px;
+        padding: 12px 16px;
+        background: rgba(150,203,183,.06);
+        color: #b7cec5;
+        font: 500 14px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        letter-spacing: .025em;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition: background .15s ease, color .15s ease, border-color .15s ease;
+    }
+    @media (hover: hover) {
+        button:hover { background: rgba(150,203,183,.15); color: var(--ink); border-color: #86b5a7; }
+        .speed-test-link:hover { color: var(--ink); }
+    }
+    button:active { background: rgba(150,203,183,.2); }
+    button:focus-visible, .speed-test-link:focus-visible { outline: 2px solid var(--water); outline-offset: 4px; }
+    .speed-test-link {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin: 16px auto 0;
+        padding: 12px 18px;
+        border-radius: 999px;
+        color: #aac1b6;
+        font-size: 12px;
+        line-height: 1.6;
+        text-align: center;
+        text-decoration: none;
+        transition: color .15s ease;
+    }
+    @media (max-width: 600px) {
+        body {
+            place-items: start center;
+            padding: 22px 16px;
+            padding: max(22px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(22px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+        }
+        .center { margin-top: clamp(8px, 4svh, 38px); }
+        .search-card { padding: 24px 16px 18px; border-radius: 34px; }
+        .heading { margin-bottom: 18px; }
+        textarea { min-height: 230px; min-height: clamp(220px, 34svh, 300px); padding: 18px; font-size: 17px; border-radius: 24px; }
+        .btn { gap: 10px; margin-top: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) { button, .speed-test-link { transition: none; } }
+</style>
+</head>
+<body>
+    <main class="center">
+        <div class="search-card">
+            <h1 class="heading">GIVE IT A GOOG!</h1>
+            <div class="input-wrap">
+                <textarea id="searchBox" aria-label="Search query" rows="8" autofocus autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" enterkeyhint="enter"></textarea>
+            </div>
+            <div class="btn">
+                <button id="search" type="button">Search ↗</button>
+                <button id="ai" type="button">AI Mode ↗</button>
+            </div>
+        </div>
+        <a class="speed-test-link" href="https://www.google.com/search?q=internet%20speed%20test" target="_self" rel="noreferrer noopener nofollow" referrerpolicy="no-referrer">Internet Speed Test ↗</a>
+    </main>
+    <script>
+    const box = document.getElementById('searchBox');
+    function search(ai) {
+        const link = document.createElement('a');
+        link.href = 'https://www.google.com/search?q=' + encodeURIComponent(box.value) + (ai ? '&udm=50' : '');
+        link.target = '_self';
+        link.rel = 'noreferrer noopener nofollow';
+        link.referrerPolicy = 'no-referrer';
+        link.click();
+    }
+    document.getElementById('search').addEventListener('click', () => search(false));
+    document.getElementById('ai').addEventListener('click', () => search(true));
+    box.addEventListener('keydown', event => {
+        // Desktop Enter searches; Shift+Enter and touch keyboards allow new lines.
+        if (event.key !== 'Enter' || event.isComposing || event.keyCode === 229 || event.shiftKey) return;
+        if (matchMedia('(hover: none) and (pointer: coarse)').matches && !event.ctrlKey && !event.metaKey) return;
+        event.preventDefault();
+        search(false);
+    });
+</script>
+</body>
+</html>
