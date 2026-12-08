@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <!-- Applies to this launcher only, not to Google pages opened by its links. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Google Account">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
+  <title>Google Account</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='23' fill='white'/%3E%3Crect x='22' y='22' width='24' height='24' rx='6' fill='%234285f4'/%3E%3Crect x='54' y='22' width='24' height='24' rx='6' fill='%23ea4335'/%3E%3Crect x='22' y='54' width='24' height='24' rx='6' fill='%23fbbc04'/%3E%3Crect x='54' y='54' width='24' height='24' rx='6' fill='%2334a853'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADMklEQVR4nO3dwWkWQRiA4T8ST54tRRuIJQj2YgH2IliCaUBL8exJIR4CEoMvhM3ufnN4ngJmBvblm4TA5Oru7u4C//Ni+gCsSxwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRyk6+kD/OPm08/d17z9+Gr3Ne/9ePd29zVff/22+5qbXS3yDukRWTy0byJHZPHQIoksca0cXca+WxxdxjlbPMXw5Dghi0eeM0LO/2azI2SJycGaJuM4f2w8Z9ORUT97v4zFMVLG5q0HP9Lg1q4V0kwcg2NjwwHGf3eYOoDJQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRykmTiOe6friAOMP8I0dQCTgzQWx+Dw2LD14PAY3Hpycoz0sXnTkY/kTTAWtcQ7pOe85bLXoDrnKZXxn4Ivi0yOE+6XHbc44bOtUMZlkcnxl+etF8ni3lpxsJQlrhXWJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDtNZ/pP59+3L3Na9vfu2+5r03n9/vvub3D192X3OzVf5kf0QWD+2byBFZPLRIIktcK0eXse8WR5dxzhZPMTw5TsjikeeMkPO/2ewIWWJysKbJOM4fG8/ZdGTUz94vY3GMlLF568GPNLi1a4U0E8fg2NhwgPHfHaYOYHKQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB2kmjuPe6TriAOOPME0dwOQgjcUxODw2bD04PAa3npwcI31s3nTkI3kTjEUt8Q7pOW+57DWoznlKZfyn4Msik+OE+2XHLU74bCuUcVlkcvzleetFsri3VhwsZYlrhTWJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJg/QHjnW+QYkhgooAAAAASUVORK5CYII=">
+  <style>
+    :root { color-scheme: light dark; --bg:#f2f2f7; --card:#fff; --ink:#1c1c1e; --muted:#62626a; --line:#e7e7ed; --blue:#0066ce; --shadow:0 5px 22px rgba(25,25,45,.045); }
+    @media (prefers-color-scheme:dark) { :root { --bg:#101014; --card:#202025; --ink:#f5f5f7; --muted:#a5a5ae; --line:#36363c; --blue:#78b7ff; --shadow:none; } }
+    * { box-sizing:border-box; }
+    html { background:var(--bg); -webkit-text-size-adjust:100%; }
+    body { margin:0; min-height:100vh; min-height:100dvh; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:16px; line-height:1.45; }
+    .shell { width:100%; max-width:520px; margin:auto; min-height:100vh; min-height:100dvh; padding:calc(32px + env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left)); }
+    .screen { animation:appear .18s ease-out; }
+    @keyframes appear { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:none; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; } }
+    h1,h2,p { margin:0; }
+    h1 { font-size:40px; line-height:1.08; font-weight:750; letter-spacing:-1.8px; }
+    .brand { display:flex; gap:5px; align-items:center; margin-bottom:17px; }
+    .brand i { display:block; width:9px; height:9px; border-radius:50%; }
+    .brand i:nth-child(1) { background:#4285f4; } .brand i:nth-child(2) { background:#ea4335; } .brand i:nth-child(3) { background:#fbbc04; } .brand i:nth-child(4) { background:#34a853; }
+    .heading { margin:32px 0 10px 3px; color:var(--muted); font-size:12px; font-weight:650; letter-spacing:1.2px; text-transform:uppercase; }
+    a { color:inherit; text-decoration:none; -webkit-tap-highlight-color:transparent; }
+    a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+    .apps { display:grid; gap:12px; }
+    .app { min-height:100px; display:flex; align-items:center; gap:15px; padding:16px; background:var(--card); border:1px solid var(--line); border-radius:21px; box-shadow:var(--shadow); transition:transform .15s,opacity .15s; }
+    .app:active,.settings:active { transform:scale(.98); opacity:.8; }
+    .app-icon { display:grid; place-items:center; width:62px; height:62px; flex:0 0 62px; border-radius:17px; background:#fff; border:1px solid #e9e9ed; }
+    .app-icon svg { width:43px; height:43px; display:block; }
+    .app-copy { flex:1; min-width:0; }
+    .app-name { display:block; font-size:19px; font-weight:650; letter-spacing:-.45px; }
+    .chevron { flex:none; width:18px; height:18px; color:var(--muted); opacity:.75; }
+    .privacy-links { display:grid; gap:10px; }
+    .settings { display:flex; gap:13px; align-items:center; padding:15px 16px; min-height:70px; background:var(--card); border:1px solid var(--line); border-radius:18px; transition:transform .15s,opacity .15s; }
+    .settings-icon { display:grid; place-items:center; width:37px; height:37px; border-radius:11px; background:var(--bg); color:var(--muted); flex:none; }
+    .settings-icon svg { width:23px; height:23px; }
+    .settings strong { display:block; font-size:16px; font-weight:650; }
+    .foot { color:var(--muted); text-align:center; font-size:12px; margin-top:30px; line-height:1.6; }
+    @media(max-width:350px) { .shell { padding-left:14px; padding-right:14px; } .app { gap:12px; padding:13px; min-height:90px; } .app-icon { width:54px; height:54px; flex-basis:54px; } .app-name { font-size:17px; } h1 { font-size:35px; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="screen" id="home" aria-labelledby="home-title">
+      <header>
+        <div class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h1 id="home-title">Google Account</h1>
+
+      </header>
+      <h2 class="heading">Applications</h2>
+      <nav class="apps" aria-label="Google applications">
+        <a class="app" href="https://mail.google.com/mail/" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <path fill="#4285f4" d="M5 38h7V18L3 11v25a2 2 0 0 0 2 2Z"/>
+              <path fill="#34a853" d="M36 38h7a2 2 0 0 0 2-2V11l-9 7Z"/>
+              <path fill="#ea4335" d="M12 18l12 9 12-9V8l-12 9L12 8Z"/>
+              <path fill="#c5221f" d="M3 11V8a3 3 0 0 1 5-2.4L12 8v10Z"/>
+              <path fill="#fbbc04" d="M45 11V8a3 3 0 0 0-5-2.4L36 8v10Z"/>
+            </svg>
+          </span>
+          <span class="app-copy"><span class="app-name">Gmail</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a class="app" href="https://calendar.google.com/calendar/" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <path fill="#fff" d="M12 12h24v24H12z"/>
+              <path fill="#4285f4" d="M7 4h34a3 3 0 0 1 3 3v5H12V4Z"/>
+              <path fill="#1967d2" d="M7 4h5v8H4V7a3 3 0 0 1 3-3Z"/>
+              <path fill="#4285f4" d="M4 12h8v24H4z"/>
+              <path fill="#188038" d="M4 36h8v8H7a3 3 0 0 1-3-3Z"/>
+              <path fill="#34a853" d="M12 36h24v8H12z"/>
+              <path fill="#fbbc04" d="M36 12h8v24h-8z"/>
+              <path fill="#ea4335" d="M36 36h8l-8 8Z"/>
+              <text x="24" y="30.5" fill="#4285f4" font-size="19" font-family="Arial,sans-serif" font-weight="600" text-anchor="middle">31</text>
+            </svg>
+          </span>
+          <span class="app-copy"><span class="app-name">Calendar</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a class="app" href="https://www.google.com/maps/" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <defs><clipPath id="pin-clip"><path d="M24 2C14.6 2 7 9.5 7 18.7c0 10 11 16.8 15.2 26.1.7 1.6 2.9 1.6 3.6 0C30 35.5 41 28.7 41 18.7 41 9.5 33.4 2 24 2Z"/></clipPath></defs>
+              <g clip-path="url(#pin-clip)"><path fill="#34a853" d="M0 0h48v48H0z"/><path fill="#4285f4" d="M0 0h39L0 39Z"/><path fill="#1a73e8" d="M0 0h20L0 20Z"/><path fill="#ea4335" d="M0 0h21L0 21Z"/><path fill="#fbbc04" d="M0 39L39 0h9v11L11 48H0Z"/><path fill="#34a853" d="M48 11v37H11Z"/></g>
+              <circle cx="24" cy="18.5" r="6.5" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="app-copy"><span class="app-name">Maps</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </nav>
+      <h2 class="heading">Privacy</h2>
+      <nav class="privacy-links" aria-label="Privacy and account settings">
+        <a class="settings" href="https://myaccount.google.com/" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="settings-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg></span>
+          <span class="app-copy"><strong>Google Account Settings</strong></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a class="settings" href="https://support.apple.com/en-us/105082" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="settings-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3.5v5.4c0 4.5-3.3 7.5-8 9.1-4.7-1.6-8-4.6-8-9.1V6.5L12 3Z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <span class="app-copy"><strong>Website Data Help</strong></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a class="settings" href="https://accounts.google.com/Logout" rel="nofollow noreferrer noopener" referrerpolicy="no-referrer">
+          <span class="settings-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h5M10 12h10m-4-4 4 4-4 4"/></svg></span>
+          <span class="app-copy"><strong>Sign Out of Google</strong></span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </nav>
+      <footer class="foot">No external resources or analytics in this launcher.<br>Google services open on their own websites.</footer>
+    </section>
+  </main>
+</body>
+</html>
